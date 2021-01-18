@@ -1,4 +1,4 @@
-Reference book: [Clojure for the Brave an True](https://www.braveclojure.com/clojure-for-the-brave-and-true/)
+Reference book: [Clojure for the Brave and True](https://www.braveclojure.com/clojure-for-the-brave-and-true/)
 
 # Basic 
 
