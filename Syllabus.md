@@ -16,6 +16,7 @@ Eight 45 minute sessions spread over a month
 # Intermediate
 
 1. Clojure core principles
+1. Unit tests
 1. High order functions
 1. Leveraging the REPL 
 1. Atoms
