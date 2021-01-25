@@ -17,6 +17,7 @@ Eight 45 minute sessions spread over a month
 
 1. Clojure core principles
 1. Unit tests
+1. Components
 1. High order functions
 1. Leveraging the REPL 
 1. Atoms
