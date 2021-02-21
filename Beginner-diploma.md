@@ -1,0 +1,32 @@
+# Social graph
+
+
+Your mission is to create a social graph and to write functions that answer questions about the social graph:
+
+1. Are two members friends?
+2. What's the average number of friends of a member
+3. Are two members connected?
+
+## Step 1
+
+Think about how to represent the social graph with immutable data structures and store the current version of the graph in an atom.
+
+Write code that generate a graph with around 1000 members and 5000 friend relationships.
+
+For sake of simplicity, you can represent a member with a string that contains the member name (and assume that no two members have the same name).
+
+## Step 2
+
+Write functions that add or remove members and friends. The functions should operate on the graph atom.
+
+## Step
+
+Write functions that query the graph:
+
+1. Are two members friends?
+2. What's the average number of friends of a member
+3. Are two members connected?
+
+Good luck!
+
+Feel free to ask questions on Slack for clarification or help.
