@@ -1,4 +1,4 @@
-# Social graph
+# 🤝 A social graph
 
 
 Your mission is to create a social graph and to write functions that answer questions about the social graph:
@@ -29,4 +29,4 @@ Write functions that query the graph:
 
 Good luck!
 
-Feel free to ask questions on Slack for clarification or help.
+Feel free to ask questions on Slack for clarification or 🆘 help.
