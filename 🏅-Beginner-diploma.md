@@ -4,8 +4,9 @@
 Your mission is to create a social graph and to write functions that answer questions about the social graph:
 
 1. Are two members friends?
-2. What's the average number of friends of a member?
-3. Are two members connected through a friendship path?
+1. What's the average number of friends?
+1. Given two friends, calculate how many friends they have in common 
+1. BONUS: Are two members connected through a friendship path (Dijsktra algo might help)?
 
 ## Step 1
 
