@@ -9,8 +9,13 @@ Your mission is to create a social graph and to write functions that answer ques
 1. BONUS: Are two members connected through a friendship path (Dijsktra algo might help)?
 
 
-Remark: The name of the persons should be real names like David or Jessica. Not machine generated names like "xhcjhfjd".
 
+Also, please write functions that change the graph:
+
+1. Add a member
+1. Remove a member
+1. Add friendship
+1. Remove friendship
 
 ## Step 1
 
@@ -19,6 +24,9 @@ Think about how to represent the social graph with immutable data structures and
 Write code that generate a graph with around 1000 members and 5000 friend relationships.
 
 For sake of simplicity, you can represent a member with a string that contains the member name (and assume that no two members have the same name).
+
+Remark: The name of the persons should be real names like David or Jessica. Not machine generated names like "xhcjhfjd".
+
 
 ## Step 2
 
