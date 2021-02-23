@@ -8,6 +8,10 @@ Your mission is to create a social graph and to write functions that answer ques
 1. Given two friends, calculate how many friends they have in common 
 1. BONUS: Are two members connected through a friendship path (Dijsktra algo might help)?
 
+
+Remark: The name of the persons should be real names like David or Jessica. Not machine generated names like "xhcjhfjd".
+
+
 ## Step 1
 
 Think about how to represent the social graph with immutable data structures and store the current version of the graph in an atom.
