@@ -5,7 +5,7 @@ Your mission is to create a social graph and to write functions that answer ques
 
 1. Are two members friends?
 2. What's the average number of friends of a member
-3. Are two members connected?
+3. Are two members connected through a friendship path?
 
 ## Step 1
 
