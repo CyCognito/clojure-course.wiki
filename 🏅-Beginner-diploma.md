@@ -20,7 +20,7 @@ For sake of simplicity, you can represent a member with a string that contains t
 
 Write functions that add or remove members and friends. The functions should operate on the graph atom.
 
-## Step
+## Step 3
 
 Write functions that query the graph:
 
