@@ -9,7 +9,6 @@ Your mission is to create a social graph and to write functions that answer ques
 1. BONUS: Are two members connected through a friendship path (Dijsktra algo might help)?
 
 
-
 Also, please write functions that change the graph:
 
 1. Add a member
@@ -17,7 +16,6 @@ Also, please write functions that change the graph:
 1. Add friendship
 1. Remove friendship
 
-Don't forget to write unit tests.
 
 ## Step 1
 
