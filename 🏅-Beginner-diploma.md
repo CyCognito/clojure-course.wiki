@@ -17,6 +17,8 @@ Also, please write functions that change the graph:
 1. Add friendship
 1. Remove friendship
 
+Don't forget to write unit tests.
+
 ## Step 1
 
 Think about how to represent the social graph with immutable data structures and store the current version of the graph in an atom.
