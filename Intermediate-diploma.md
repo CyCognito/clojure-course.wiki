@@ -16,6 +16,7 @@ Also, please write functions that change the graph:
 1. Add friendship
 1. Remove friendship
 
+Remark: Make sure the main functions have a docstring (at least 5 functions!)
 
 ## Step 1
 
