@@ -21,7 +21,7 @@ Remark: Make sure the main functions have a docstring (at least 5 functions!)
 
 ## Step 1
 
-Think about how to represent the social graph with immutable data structures and store the current version of the graph in an atom.
+Think about how to represent the social graph with immutable data structures.
 
 Write code that generate a graph with around 1000 members and 5000 friend relationships.
 
