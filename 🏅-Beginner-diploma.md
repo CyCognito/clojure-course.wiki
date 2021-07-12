@@ -9,7 +9,7 @@ Your mission is to create a social graph and to write functions that answer ques
 1. BONUS: Are two members connected through a friendship path (Dijsktra algo might help)?
 
 
-Also, please write functions that change the graph:
+Also, please write functions that change the graph, **without using any atoms**:
 
 1. Add a member
 1. Remove a member
