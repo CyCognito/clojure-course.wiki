@@ -32,7 +32,7 @@ Remark: The name of the persons should be real names like David or Jessica. Not 
 
 ## Step 2
 
-Write functions that add or remove members and friends. The functions should operate on the graph atom.
+Write functions that add or remove members and friends. The functions should return a new version of the graph.
 
 ## Step 3
 
