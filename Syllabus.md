@@ -2,8 +2,6 @@ Reference book: [Clojure for the Brave and True](https://www.braveclojure.com/cl
 
 # Basic 
 
-Eight 45 minute sessions spread over a month
-
 1. Environment Setup
 1. Syntax 
 1. Immutable collections
